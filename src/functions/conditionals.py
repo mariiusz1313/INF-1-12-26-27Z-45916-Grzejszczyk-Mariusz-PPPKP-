@@ -7,11 +7,17 @@ def sign(value):
 
 def absolute_value(value):
     # Return value without its sign.
+
+    return abs(value)
+
     pass
 
 
 def max_of_two(a, b):
     # Return the larger value.
+    
+    return max(a, b)
+
     pass
 
 
