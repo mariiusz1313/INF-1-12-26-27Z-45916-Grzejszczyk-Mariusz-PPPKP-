@@ -37,9 +37,11 @@ def compare(a, b):
 
 def are_all_equal(values):
     # Check if all values are the same.
+
     pass
 
 
 def max_of_three(a, b, c):
+    # Return max values a, b, c
     return max(a, b, c)
     pass
