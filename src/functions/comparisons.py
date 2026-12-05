@@ -38,6 +38,8 @@ def compare(a, b):
 def are_all_equal(values):
     # Check if all values are the same.
 
+    return all(v == values[0]for v in values)
+ #!!!!!!
     pass
 
 
