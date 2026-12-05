@@ -41,5 +41,5 @@ def are_all_equal(values):
 
 
 def max_of_three(a, b, c):
-    # Return the largest of the three values.
+    return max(a, b, c)
     pass
