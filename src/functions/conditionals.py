@@ -1,5 +1,7 @@
 def sign(value):
     # Return -1, 0, or 1 based on value.
+
+    return (value > 0) - (value < 0)
     pass
 
 
