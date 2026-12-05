@@ -15,7 +15,7 @@ def is_less(a, b):
 
     return a < b
     pass
-
+#testowy
 
 def is_between(value, lower, upper):
     # Check if value is between lower and upper, including both ends.
