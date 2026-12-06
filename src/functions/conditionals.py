@@ -77,9 +77,14 @@ def classify_temperature(temperature):
 
 
 def clamp_to_limit(value, limit):
-    # If value is greater than limit, replace it with limit. Return value.
-    # A single if without else - nothing happens when the condition is False.
-    pass
+        # If value is greater than limit, replace it with limit. Return value.
+        # A single if without else - nothing happens when the condition is False.
+
+    if value > limit:
+        value = limit
+    
+    return limit
+
 
 
 def is_leap_year(year):
