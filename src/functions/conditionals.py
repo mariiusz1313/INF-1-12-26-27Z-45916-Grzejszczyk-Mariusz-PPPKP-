@@ -50,12 +50,25 @@ def fizz_buzz(value):
     # Return Buzz for multiples of 5.
     # Return the value otherwise.
 
-    aaa
-    pass
+    if value % 3 == 0 and value % 5 == 0:
+        return "FizzBuzz"
+    elif value % 3 == 0:
+        return "Fizz"
+    elif value % 5 == 0:
+        return "Buzz"
+    else:
+        return value            
+
+
+
 
 
 def classify_temperature(temperature):
     # Return cold below 15, warm from 15 to below 25, hot from 25 up.
+
+    
+
+
     pass
 
 
