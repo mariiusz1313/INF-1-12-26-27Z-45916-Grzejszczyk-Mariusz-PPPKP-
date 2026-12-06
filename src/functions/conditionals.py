@@ -99,7 +99,7 @@ def ticket_price(age, is_student):
     # return 10 for students and 20 for everyone else.
 
 
-    
+
 
 
     pass
@@ -109,4 +109,9 @@ def http_status(code):
     # Use match/case: 200 -> "OK", 404 -> "Not Found", 500 | 502 | 503 -> "Server Error",
     # any other code from 400 to 499 -> "Client Error" (a case with a guard: case c if ...),
     # anything else -> "Unknown" (the wildcard case _).
+
+
+
+
+    
     pass
