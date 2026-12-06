@@ -1,18 +1,29 @@
 class Calculator:
     def add(self, a: float, b: float) -> float:
         # Use `+` operator.
+        return a + b     
+
         pass
 
     def subtract(self, a: float, b: float) -> float:
         # Use `-` operator.
+
+        return a - b
+
         pass
 
     def multiply(self, a: float, b: float) -> float:
         # Use `*` operator.
+
+        return a * b
         pass
 
     def divide(self, a: float, b: float) -> float:
         # Raise ValueError exception if b is 0.
 
         # Use `/` operator.
+
+        return a / b
+
+
         pass
