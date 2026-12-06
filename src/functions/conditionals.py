@@ -2,7 +2,7 @@ def sign(value):
     # Return -1, 0, or 1 based on value.
 
     return (value > 0) - (value < 0)
-    pass
+  
 
 
 def absolute_value(value):
@@ -10,7 +10,7 @@ def absolute_value(value):
 
     return abs(value)
 
-    pass
+
 
 
 def max_of_two(a, b):
@@ -18,7 +18,7 @@ def max_of_two(a, b):
     
     return max(a, b)
 
-    pass
+
 
 
 def grade(score):
@@ -42,7 +42,6 @@ def grade(score):
     else:
         return "F"
 
-    pass
 
 
 def fizz_buzz(value):
