@@ -16,4 +16,3 @@ class Calculator:
 
         # Use `/` operator.
         pass
-a
