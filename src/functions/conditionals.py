@@ -97,6 +97,11 @@ def is_leap_year(year):
 def ticket_price(age, is_student):
     # Return 5 for age below 18. Otherwise check is_student inside that branch (nested if):
     # return 10 for students and 20 for everyone else.
+
+
+    
+
+
     pass
 
 
