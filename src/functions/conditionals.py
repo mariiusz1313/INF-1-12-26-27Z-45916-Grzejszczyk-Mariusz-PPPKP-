@@ -90,7 +90,8 @@ def clamp_to_limit(value, limit):
 def is_leap_year(year):
     # Return True for years divisible by 4, except years divisible by 100 that are not divisible by 400.
     # Use one condition combining and/or/not.
-    pass
+    return (year % 4 == 0) and not (year % 100 == 0 and year % 400 != 0)
+
 
 
 def ticket_price(age, is_student):
