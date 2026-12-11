@@ -104,21 +104,30 @@ def group_by_length(words):
 
 
 def names_sorted_by_age(people):
-    # people is a list of dicts like {"name": "Ada", "age": 36}. Return the names from youngest to oldest.
+    # people is a list of dicts like {"name": -"Ada", "age": 36}. Return the names from youngest to oldest.
     # People of the same age keep their original order (sorted() is stable). Do not change people.
-    pass
+    
+    sorted_people = sorted(people, key=lambda person: person["age"])
+    return [person["name"] for person in sorted_people]
+
+
 
 
 def sort_and_reverse(values):
     # Call values.sort(), then values.reverse(), and return the tuple of what the two calls returned.
     # Both change the list in place and return None - so "values = values.sort()" would lose the list.
-    pass
+    sort_result = values.sort()
+    reverse_result = values.reverse()
+    return (sort_result, reverse_result)
 
 
 def edit_slices(values):
     # Change values in place: replace values[1:3] with ["a", "b", "c"] (a slice can get a different number
     # of elements), then del values[0], then del values[-2:]. Return nothing.
-    pass
+    values[1:3] = ["a", "b", "c"]
+    del values[0]
+    del values[-2:]
+    
 
 
 def remove_negatives_in_place(values):
