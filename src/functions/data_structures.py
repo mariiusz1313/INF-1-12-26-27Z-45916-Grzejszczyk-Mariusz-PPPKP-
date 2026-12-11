@@ -72,23 +72,35 @@ def dict_views(mapping):
 def edit_set(items):
     # Change the set in place: add 4, discard 99 (no error if missing), then remove 1 (KeyError if missing).
     # Return nothing.
-    pass
+    items.add(4)
+    items.discard(99)
+    items.remove(1)
 
 
 def head_and_tail(values):
     # Return (first, rest) using star unpacking: first, *rest = values. rest is always a list.
     # An empty sequence raises ValueError (nothing to unpack into first).
-    pass
+    first, *rest = values
+    return (first, rest)
 
 
 def frequencies(values):
     # Return a dict mapping each value to how many times it appears, in order of first appearance.
-    pass
-
+    
+    counts = {}
+    for value in values:
+        counts[values] = counts.get(value, 0) + 1
+    return counts
 
 def group_by_length(words):
     # Return a dict of lists: word length -> words of that length, in their original order (a nested structure).
-    pass
+   
+   groups = {}
+   for word in words:
+       groups.setdefault(len(word), []).append(word)
+   return groups
+
+
 
 
 def names_sorted_by_age(people):
