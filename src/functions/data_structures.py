@@ -41,17 +41,32 @@ def run_queue(operations):
     # A queue is first in, first out (FIFO). Use collections.deque: append() to enqueue, popleft() to dequeue.
     # operations is a list of ("push", value) or ("pop",). Return the dequeued values in order.
     # Popping an empty queue raises IndexError.
-    pass
+
+    queue = deque()
+    dequeued = []
+
+    for operation in operations:
+        if operation[0] =="push":
+            queue.append(operation[1])
+        elif operation[0] == "pop":
+            dequeued.append(queue.popleft())
+    return dequeued
+
 
 
 def pop_key(mapping, key):
     # Remove key from mapping and return its value (mapping.pop(key)). A missing key raises KeyError.
-    pass
+    return mapping.pop(key)
+
 
 
 def dict_views(mapping):
     # Return the tuple (list of keys, list of values, list of (key, value) pairs), in insertion order.
-    pass
+   
+   return (list(mapping.keys()), list(mapping.values()), list(mapping.items()))
+   
+  
+   
 
 
 def edit_set(items):
