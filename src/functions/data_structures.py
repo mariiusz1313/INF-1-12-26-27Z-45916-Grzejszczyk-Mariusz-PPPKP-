@@ -259,7 +259,6 @@ def summarize(collection):
 def any_all_negative(values):
     # Return (any value is negative, all values are negative) using any() and all().
     # For an empty collection any() is False and all() is True (nothing breaks the rule).
-    
     return (any(v < 0 for v in values), all(v < 0 for v in values))
     
 
