@@ -13,14 +13,28 @@ def slices(values):
 def edit_list(values):
     # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
     # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
-    pass
+   values.append(4)
+   values.insert(0, 0)
+   values.remove(2)
+   values.extend([5, 6])
+   return values.pop()
+   
 
 
 def run_stack(operations):
     # A stack is last in, first out (LIFO). Use a list: append() to push, pop() to pop.
     # operations is a list of ("push", value) or ("pop",). Return the popped values in order.
     # Popping an empty stack raises IndexError.
-    pass
+  stack = []
+  popped = []
+
+  for operation in operations:
+   if operations[0] == "push":
+    stack.append(operations[1])
+   elif operation[0] == "pop":
+    popped.append(stack.pop())
+  
+
 
 
 def run_queue(operations):
