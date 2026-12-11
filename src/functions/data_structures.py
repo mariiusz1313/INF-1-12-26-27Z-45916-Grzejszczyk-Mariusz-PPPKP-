@@ -30,7 +30,7 @@ def run_stack(operations):
 
   for operation in operations:
    if operation[0] == "push":
-    stack.append(operations[1])
+    stack.append(operation[1])
    elif operation[0] == "pop":
     popped.append(stack.pop())
   return popped
@@ -232,7 +232,7 @@ def describe_point(point):
     # point looks like ((x, y), label). Unpack it in one step: (x, y), label = point.
     # Return f"{label} at {x},{y}". A wrong number of values raises ValueError.
     (x, y), label = point
-    return f"{label} at {x}, {y}"
+    return f"{label} at {x},{y}"
 
 
 
