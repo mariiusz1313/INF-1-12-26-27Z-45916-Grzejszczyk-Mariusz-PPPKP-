@@ -127,21 +127,28 @@ def edit_slices(values):
     values[1:3] = ["a", "b", "c"]
     del values[0]
     del values[-2:]
-    
+
 
 
 def remove_negatives_in_place(values):
     # Remove the negative numbers from values in place - the caller's list must change. Return nothing.
     # Do not call remove() while looping over the same list: the next element gets skipped.
     # Build the result and assign it to the whole slice instead: values[:] = [...].
-    pass
+    values[:] = [v for v in values if v >= 0]
+
+
+
 
 
 def pop_first_and_clear(values):
     # Remove and return the first element with values.pop(0), then empty the list with values.clear().
     # clear() empties the same object, so every other name for this list sees it empty (values = [] would not).
     # pop() on an empty list raises IndexError.
-    pass
+   first = values.pop(0)
+   values.clear()
+   return first
+
+
 
 
 def edit_dict(mapping):
@@ -149,19 +156,31 @@ def edit_dict(mapping):
     # mapping.update({"b": 2, "c": 3}), mapping.setdefault("a", 100) (a exists, so nothing changes),
     # mapping.setdefault("d", 4) (d is missing, so it is added), del mapping["c"].
     # Then return mapping.popitem() - it removes and returns the last inserted (key, value) pair.
-    pass
+    
+    mapping["a"] = 1
+    mapping.update({"b": 2, "c": 3})
+    mapping.setdefault("a", 100)
+    mapping.setdefault("d", 4)
+    del mapping["c"]
+    return mapping.popitem()
 
 
 def empty_groups(keys):
     # Return a dict that maps every key to its own new empty list.
     # dict.fromkeys(keys, []) would give every key the SAME list object - appending to one would change all.
-    pass
+    return {key: [] for key in keys}
+    
+
+
 
 
 def remove_zero_values(mapping):
     # Delete every key whose value is 0 from mapping, in place. Return nothing.
     # Deleting keys while looping over the dict itself raises RuntimeError - loop over list(mapping) instead.
-    pass
+   for key in list(mapping):
+       if mapping[key] == 0:
+           del mapping[key]
+   
 
 
 def keys_by_value(mapping):
