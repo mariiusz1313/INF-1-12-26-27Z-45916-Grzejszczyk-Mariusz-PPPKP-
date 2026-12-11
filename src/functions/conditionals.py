@@ -98,12 +98,15 @@ def ticket_price(age, is_student):
     # Return 5 for age below 18. Otherwise check is_student inside that branch (nested if):
     # return 10 for students and 20 for everyone else.
 
+    if age < 18:
+        return 5
+    else:
+        if is_student:
+            return 10
+        else:
+            return 20
 
-
-
-
-    pass
-
+    
 
 def http_status(code):
     # Use match/case: 200 -> "OK", 404 -> "Not Found", 500 | 502 | 503 -> "Server Error",
