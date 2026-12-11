@@ -5,7 +5,7 @@ def slices(values):
     # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
     # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
     
-    return (values[1:3], values[-2], values[::2], values[::-1])
+    return (values[1:3], values[-2:], values[::2], values[::-1])
     
 
 
@@ -29,10 +29,11 @@ def run_stack(operations):
   popped = []
 
   for operation in operations:
-   if operations[0] == "push":
+   if operation[0] == "push":
     stack.append(operations[1])
    elif operation[0] == "pop":
     popped.append(stack.pop())
+  return popped
   
 
 
@@ -89,7 +90,7 @@ def frequencies(values):
     
     counts = {}
     for value in values:
-        counts[values] = counts.get(value, 0) + 1
+        counts[value] = counts.get(value, 0) + 1
     return counts
 
 def group_by_length(words):
