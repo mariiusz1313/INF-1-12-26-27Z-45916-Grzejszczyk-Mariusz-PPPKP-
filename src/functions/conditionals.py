@@ -81,7 +81,7 @@ def clamp_to_limit(value, limit):
         # A single if without else - nothing happens when the condition is False.
 
     if value > limit:
-        value = limit
+      value = limit
     
     return limit
 

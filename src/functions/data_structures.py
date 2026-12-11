@@ -4,7 +4,10 @@ from collections import deque
 def slices(values):
     # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
     # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
-    pass
+    
+    return (values[1:3], values[-2], values[::2], values[::-1])
+    
+
 
 
 def edit_list(values):
