@@ -58,42 +58,42 @@ def sum_of_tenths():
 
 def repeat(text, times):
     # Return text repeated times times (text * times).
-    pass
+    return text * times
 
 
 def to_bytes(text):
     # Return text encoded to bytes (utf-8).
-    pass
+    return text.encode('utf-8')
 
 
 def is_none(value):
     # Check if value is None. Only None - not 0, "", [] or False.
-    pass
+    return value is None
 
 
 def add_one(value):
     # Return value + 1. Must stay exact even for very large integers.
-    pass
+   return value + 1
 
 
 def append_item(items, item):
     # Append item to the list in place and return None.
-    pass
+    items.append(item)
 
 
 def try_assign_string_index(text):
     # Try to assign "J" to text[0]. Strings are immutable, so this raises TypeError.
-    pass
+   text[0] = "J"
 
 
 def try_assign_tuple_index(items):
     # Try to assign 0 to items[0]. Tuples are immutable, so this raises TypeError.
-    pass
+   items[0] = 0
 
 
 def to_char(code):
     # Return the one-character string for this Unicode code point.
-    pass
+    return chr(code)
 
 
 def to_code(char):
