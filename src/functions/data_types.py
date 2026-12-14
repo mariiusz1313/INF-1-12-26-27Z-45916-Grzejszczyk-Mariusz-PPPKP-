@@ -98,79 +98,82 @@ def to_char(code):
 
 def to_code(char):
     # Return the Unicode code point of this one-character string.
-    pass
+    return ord(char)
 
 
 def to_list(text):
     # Return the string as a list of single characters.
-    pass
+    return list(text)
 
 
 def join_chars(chars):
     # Join the list of characters into one string (no separator).
-    pass
+    return "".join(chars)
 
 
 def round_value(value):
     # Return value rounded to the nearest integer using round().
-    pass
+    return round(value)
 
 
 def mixed_sum_type(a, b):
     # Return the type name of a + b.
-    pass
+    return type(a + b).__name__
 
 
 def is_nan(value):
     # Check if value is NaN. NaN is the only value not equal to itself.
-    pass
+    return value != value
 
 
 def concat_str_int(text, number):
     # Return text + number. Python does not convert implicitly, so this raises TypeError.
-    pass
+   return text + number
 
 
 def from_bytes(data):
     # Decode bytes to a string (utf-8).
-    pass
+    return data.decode('utf-8')
 
 
 def aliased_lists():
     # Start with [1], bind a second name to the same list, append 2 via the second name.
     # Return the list seen through the first name - both names refer to one object.
-    pass
+    first = [1]
+    second = first
+    second.append(2)
+    return first
 
 
 def to_int_with_base(text, base):
     # Convert text to an integer written in the given base (2, 8, 16...).
     # With base 0 the prefix decides: "0b" binary, "0o" octal, "0x" hexadecimal.
-    pass
+    return int(text, base)
 
 
 def int_representations(value):
     # Return the tuple (binary, octal, hexadecimal) strings of value, e.g. "0b1010", "0o12", "0xa".
-    pass
+    return (bin(value), oct(value), hex(value))
 
 
 def complex_parts(value):
     # Return the tuple (real part, imaginary part, conjugate, absolute value) of a complex number.
-    pass
+    return (value.real, value.imag, value.conjugate(), abs(value))
 
 
 def make_range(start, stop, step):
     # Return range(start, stop, step). stop is excluded and the range is immutable.
-    pass
+    return range(start, stop, step)
 
 
 def make_single_tuple(value):
     # Return a one-element tuple. (value) is just value in parentheses - the comma makes a tuple.
-    pass
+   return (value,)
 
 
 def to_bytearray(text):
     # Return text encoded (utf-8) as a bytearray - the mutable version of bytes.
-    pass
+    return bytearray(text, 'utf-8')
 
 
 def is_hashable(value):
