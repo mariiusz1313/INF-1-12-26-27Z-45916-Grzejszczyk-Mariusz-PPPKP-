@@ -22,37 +22,38 @@ def to_str(value):
 
 def to_bool(value):
     # Convert value to a boolean.
-    pass
+    return bool(value)
 
 
 def is_integer(value):
     # Check if value is an integer. bool is not an integer here.
-    pass
+    return isinstance(value, int) and not isinstance(value, bool)
 
 
 def is_float(value):
     # Check if value is a float.
-    pass
+    return isinstance(value, float)
+    
 
 
 def true_division_type(a, b):
     # Return the type name of a / b. True division always returns a float.
-    pass
+    return type(a/b).__name__
 
 
 def floor_division_type(a, b):
     # Return the type name of a // b. The result type depends on the operands.
-    pass
+   return type(a//b).__name__
 
 
 def truncate(value):
     # Return value as an integer truncated toward zero (not rounded).
-    pass
+    return int(value)
 
 
 def sum_of_tenths():
     # Return the sum of 0.1 and 0.2.
-    pass
+    return 0.1 + 0.2
 
 
 def repeat(text, times):
