@@ -1,21 +1,23 @@
 def get_type_name(value):
     # Return the type name of value.
-    pass
+    return type(value).__name__
+
+
 
 
 def to_int(value):
     # Convert value to an integer.
-    pass
+    return int(value)
 
 
 def to_float(value):
     # Convert value to a float.
-    pass
+    return float(value)
 
 
 def to_str(value):
     # Convert value to a string.
-    pass
+    return str(value)
 
 
 def to_bool(value):
