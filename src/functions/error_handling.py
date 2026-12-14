@@ -1,13 +1,21 @@
 def safe_divide(a, b, default=None):
     # Divide a by b.
     # Return the default if b is zero.
-    pass
+    if b == 0:
+        return default
+    return a / b
 
 
 def parse_int(value, default=None):
     # Convert value to an integer.
     # Return the default if conversion fails.
-    pass
+    try:
+        return int(value)
+    except (ValueError, TypeError):
+        return default
+
+
+
 
 
 def get_element(values, index):
