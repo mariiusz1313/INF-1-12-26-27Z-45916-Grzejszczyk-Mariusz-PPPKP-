@@ -68,15 +68,22 @@ class DataStructureTools:
     def head_and_tail(self, values):
         # Return (first, rest) using star unpacking: first, *rest = values. rest is always a list.
         # An empty sequence raises ValueError (nothing to unpack into first).
-        pass
+        first, *rest = values
+        return (first, rest)
 
     def frequencies(self, values):
         # Return a dict mapping each value to how many times it appears, in order of first appearance.
-        pass
+        counts = {}
+        for value in values:
+            counts[value] = counts.get(value, 0) + 1
+        return counts
 
     def group_by_length(self, words):
         # Return a dict of lists: word length -> words of that length, in their original order (a nested structure).
-        pass
+        groups = {}
+        for word in words:
+            groups.setdefault(len(word), []).append(word)
+        return groups
 
     def names_sorted_by_age(self, people):
         # people is a list of dicts like {"name": "Ada", "age": 36}. Return the names from youngest to oldest.
