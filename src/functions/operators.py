@@ -1,31 +1,31 @@
 def modulo(a, b):
     # Return the remainder after dividing a by b.
-    pass
+    return a % b
 
 
 def floor_divide(a, b):
     # Divide a by b and round down to a whole number.
-    pass
+    return a // b
 
 
 def power(base, exponent):
     # Raise base to exponent.
-    pass
+    return base ** exponent
 
 
 def divide_with_remainder(a, b):
     # Return the whole-number result and remainder.
-    pass
+    return a // b, a % b
 
 
 def is_even(value):
     # Check if value is even.
-    pass
+    return value % 2 == 0
 
 
 def is_odd(value):
     # Check if value is odd.
-    pass
+    return value % 2 != 0
 
 
 def logical_and(a, b):
