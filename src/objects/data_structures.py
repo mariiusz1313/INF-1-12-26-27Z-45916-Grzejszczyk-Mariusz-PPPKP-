@@ -5,37 +5,65 @@ class DataStructureTools:
     def slices(self, values):
         # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
         # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
-        pass
+        return (values[1:3], values[-2:], values[::2], values[::-1])
+
 
     def edit_list(self, values):
         # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
         # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
-        pass
+        values.append(4)
+        values.insert(0, 0)
+        values.remove(2)
+        values.extend([5, 6])
+        return values.pop()
 
+    
     def run_stack(self, operations):
         # A stack is last in, first out (LIFO). Use a list: append() to push, pop() to pop.
         # operations is a list of ("push", value) or ("pop",). Return the popped values in order.
         # Popping an empty stack raises IndexError.
-        pass
+        stack = []
+        popped = []
+
+        for operation in operations:
+         if operation[0] == "push":
+          stack.append(operation[1])
+         elif operation[0] == "pop":
+          popped.append(stack.pop())
+            
+        return popped    
 
     def run_queue(self, operations):
         # A queue is first in, first out (FIFO). Use collections.deque: append() to enqueue, popleft() to dequeue.
         # operations is a list of ("push", value) or ("pop",). Return the dequeued values in order.
         # Popping an empty queue raises IndexError.
-        pass
+        
+        queue = deque()
+        dequeued = []
+
+        for operation in operations:
+            if operation[0] =="push":
+                queue.append(operation[1])
+            elif operation[0] == "pop":
+                dequeued.append(queue.popleft())
+        return dequeued
 
     def pop_key(self, mapping, key):
         # Remove key from mapping and return its value (mapping.pop(key)). A missing key raises KeyError.
-        pass
+        return mapping.pop(key)
+    
 
     def dict_views(self, mapping):
         # Return the tuple (list of keys, list of values, list of (key, value) pairs), in insertion order.
-        pass
+        return (list(mapping.keys()), list(mapping.values()), list(mapping.items()))
 
+           
     def edit_set(self, items):
         # Change the set in place: add 4, discard 99 (no error if missing), then remove 1 (KeyError if missing).
         # Return nothing.
-        pass
+        items.add(4)
+        items.discard(99)
+        items.remove(1)
 
     def head_and_tail(self, values):
         # Return (first, rest) using star unpacking: first, *rest = values. rest is always a list.
