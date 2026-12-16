@@ -66,11 +66,11 @@ def fizz_buzz(value):
 def classify_temperature(temperature):
     # Return cold below 15, warm from 15 to below 25, hot from 25 up.
     if temperature < 15:
-        return "Cold"
+        return "cold"
     elif temperature < 25:
-        return "Warm"
+        return "warm"
     else:
-        return "Hot"
+        return "hot"
 
 
 
@@ -81,9 +81,9 @@ def clamp_to_limit(value, limit):
         # A single if without else - nothing happens when the condition is False.
 
     if value > limit:
-      value = limit
+        value = limit
     
-    return limit
+    return value
 
 
 
